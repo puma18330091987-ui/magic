@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>✨Судьба в цифрах✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background: linear-gradient(180deg, #e8dcff 0%, #f7f0ff 100%);
+    color:#5c4785;
+    overflow-x:hidden;
+    min-height:100vh;
+    position:relative;
+}
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    pointer-events:none;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+    width:4px;
+    height:4px;
+    background:white;
+    border-radius:50%;
+    animation: twinkle 3s infinite ease-in-out;
+    opacity:0.7;
+}
+
+@keyframes twinkle{
+    0%,100%{
+        opacity:0.2;
+        transform:scale(1);
+    }
+    50%{
+        opacity:1;
+        transform:scale(1.8);
+    }
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:500px;
+    margin:auto;
+    padding:20px;
+}
+
+.hero{
+    margin-top:30px;
+    background:rgba(255,255,255,0.45);
+    backdrop-filter:blur(12px);
+    border-radius:30px;
+    padding:35px 25px;
+    text-align:center;
+    box-shadow:0 10px 40px rgba(142, 106, 200, 0.25);
+    border:1px solid rgba(255,255,255,0.5);
+}
+
+.name{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:10px;
+    color:#7b5db5;
+}
+
+.project{
+    font-size:22px;
+    margin-bottom:15px;
+    font-family:'Marck Script', cursive;
+    color:#9d73d8;
+}
+
+.slogan{
+    font-size:20px;
+    line-height:1.5;
+    font-family:'Marck Script', cursive;
+    color:#6e559d;
+}
+
+.magic-icon{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.tool{
+    margin-top:30px;
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(10px);
+    border-radius:30px;
+    padding:30px 25px;
+    box-shadow:0 10px 40px rgba(142, 106, 200, 0.2);
+}
+
+.tool h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#7a5bb7;
+}
+
+.tool p{
+    text-align:center;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.magic-btn{
+    width:100%;
+    border:none;
+    border-radius:18px;
+    padding:18px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    background:linear-gradient(90deg,#f6d97d,#f3c95b);
+    color:#6c4b95;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(243,201,91,0.4);
+}
+
+.magic-btn:hover{
+    transform:translateY(-3px) scale(1.02);
+}
+
+.result{
+    margin-top:25px;
+    padding:22px;
+    border-radius:22px;
+    background:rgba(255,255,255,0.8);
+    display:none;
+    animation:fadeIn 0.6s ease;
+    font-size:17px;
+    line-height:1.7;
+    color:#5d4a83;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.telegram-btn{
+    display:block;
+    text-align:center;
+    margin-top:30px;
+    text-decoration:none;
+    background:linear-gradient(90deg,#9d73d8,#7a5bb7);
+    color:white;
+    padding:18px;
+    border-radius:18px;
+    font-weight:600;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(122,91,183,0.35);
+}
+
+.telegram-btn:hover{
+    transform:translateY(-3px);
+}
+
+.footer{
+    text-align:center;
+    margin:35px 0 20px;
+    color:#7b6a99;
+    font-size:14px;
+}
+
+.glow{
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:#d7b6ff;
+    filter:blur(90px);
+    opacity:0.35;
+    z-index:0;
+}
+
+.glow1{
+    top:-80px;
+    left:-100px;
+}
+
+.glow2{
+    bottom:-100px;
+    right:-80px;
+}
+
+@media(max-width:600px){
+
+    .name{
+        font-size:34px;
+    }
+
+    .slogan{
+        font-size:18px;
+    }
+
+}
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+
+<div class="container">
+
+    <div class="hero">
+
+        <div class="magic-icon">✨🌙✨</div>
+
+        <div class="name">Маргарита</div>
+
+        <div class="project">✨Судьба в цифрах✨</div>
+
+        <div class="slogan">
+            «Ты не потерялась — Вселенная просто ведёт тебя к новой версии себя»
+        </div>
+
+    </div>
+
+    <div class="tool">
+
+        <h2>Послание Вселенной</h2>
+
+        <p>
+            Нажми на кнопку — и получи знак, который тебе важно услышать именно сегодня ✨
+        </p>
+
+        <button class="magic-btn" onclick="showMessage()">
+            Получить предсказание ✨
+        </button>
+
+        <div class="result" id="result"></div>
+
+    </div>
+
+    <a class="telegram-btn" href="https://t.me/puma183" target="_blank">
+        Записаться к Маргарите
+    </a>
+
+    <div class="footer">
+        Маргарита • ✨Судьба в цифрах✨
+    </div>
+
+</div>
+
+<script>
+
+const messages = [
+
+"🌙 Сейчас Вселенная закрывает перед тобой старую дверь, потому что впереди уже открывается новая. Не бойся перемен.",
+
+"✨ Деньги приходят туда, где человек перестаёт сомневаться в своей ценности. Тебе пора выбрать себя.",
+
+"💫 Очень скоро ты получишь знак, который подтвердит — ты идёшь правильным путём.",
+
+"🌸 Твоя энергия сейчас обновляется. Не пытайся быть прежней версией себя.",
+
+"🔮 Ответ, который ты ищешь, уже внутри тебя. Тишина даст больше, чем советы других.",
+
+"✨ В ближайшие недели тебя ждёт неожиданная возможность. Главное — не испугаться нового.",
+
+"🌙 Кто-то вспоминает о тебе чаще, чем ты думаешь.",
+
+"💫 Ты входишь в период, когда Вселенная начнёт возвращать тебе всё хорошее, что ты отдала людям.",
+
+"✨ Твоя интуиция сейчас сильнее логики. Доверься ощущениям.",
+
+"🌸 Перемены, которых ты боялась, приведут тебя к более счастливой жизни."
+
+];
+
+function showMessage(){
+
+    const result = document.getElementById('result');
+
+    const random = messages[Math.floor(Math.random()*messages.length)];
+
+    result.style.display = 'block';
+
+    result.innerHTML = random;
+
+}
+
+const starsContainer = document.querySelector('.stars');
+
+for(let i = 0; i < 60; i++){
+
+    const star = document.createElement('div');
+
+    star.classList.add('star');
+
+    star.style.top = Math.random() * 100 + '%';
+
+    star.style.left = Math.random() * 100 + '%';
+
+    star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+
+    star.style.opacity = Math.random();
+
+    starsContainer.appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
